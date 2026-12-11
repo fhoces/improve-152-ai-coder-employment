@@ -1,0 +1,16 @@
+Tests on made-up inputs (MADE UP, FOR EXECUTION ONLY); no numbers reported.
+passed	a1 homothetic industries give Z equal to coder employment
+passed	a2 homothetic industries give a zero post-trend coefficient
+passed	b1 planted post-trend recovered exactly
+passed	b2 planted trend recovered exactly
+passed	b3 equation 1 recovers the same break
+passed	c1 leave-one-out and total growth give different counterfactuals
+passed	c2 both counterfactuals equal coder employment in the normalization month
+passed	c3 zero-employment cells leave the counterfactual finite
+passed	d1 October filled with the mean of September and November
+passed	e1 lumping rule
+passed	e2 threshold zero lumps nothing
+passed	f1 occupation groups of Table 1
+passed	g1 extraction keeps employed adult civilians only
+passed	g2 extraction reads codes and implied decimals
+ALL PASSED

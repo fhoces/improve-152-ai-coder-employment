@@ -1,0 +1,60 @@
+check	paper	ours	rule	verdict
+gate 1 Table 1 share occ2010 1010	paper 0.288	ours 0.2882	within 10 percent (plan rule); within one unit of the last printed digit: yes	PASS
+gate 1 Table 1 share occ2010 1020	paper 1.369	ours 1.3684	within 10 percent (plan rule); within one unit of the last printed digit: yes	PASS
+gate 1 Table 1 share occ2010 1100	paper 0.137	ours 0.1366	within 10 percent (plan rule); within one unit of the last printed digit: yes	PASS
+gate 1 Table 1 share occ2010 1060	paper 0.087	ours 0.0867	within 10 percent (plan rule); within one unit of the last printed digit: yes	PASS
+gate 1 Table 1 share occ2010 7900	paper 0.049	ours 0.0491	within 10 percent (plan rule); within one unit of the last printed digit: yes	PASS
+gate 1 Table 1 share occ2010 5920	paper 0.011	ours 0.0106	within 10 percent (plan rule); within one unit of the last printed digit: yes	PASS
+gate 1 Table 1 share occ2010 1760	paper 0.279	ours 0.2788	within 10 percent (plan rule); within one unit of the last printed digit: yes	PASS
+gate 1 Table 1 share occ2010 1240	paper 0.233	ours 0.2325	within 10 percent (plan rule); within one unit of the last printed digit: yes	PASS
+gate 1 Table 1 share occ2010 1700	paper 0.017	ours 0.0166	within 10 percent (plan rule); within one unit of the last printed digit: yes	PASS
+gate 1 Table 1 share occ2010 1000	paper 1.235	ours 1.2343	within 10 percent (plan rule); within one unit of the last printed digit: yes	PASS
+gate 1 Table 1 cumulative share of coders	paper 3.703	ours 3.7018	within 4 percent	PASS
+gate 2 Table 2 computer systems design coders_share_of_ind	paper 44.99	ours 44.989	within 10 percent (plan rule); within one unit of the last printed digit: yes	PASS
+gate 2 Table 2 computer systems design ind_share_of_emp	paper 2.68	ours 2.684	within 10 percent (plan rule); within one unit of the last printed digit: yes	PASS
+gate 2 Table 2 computer systems design ind_share_of_coders	paper 32.61	ours 32.615	within 10 percent (plan rule); within one unit of the last printed digit: yes	PASS
+gate 3 Table 5 col 1 (All industries, All) Trend (CPS levels, no CES scaling)	paper 4.882	ours 4.851	diagnostic	close (within 4 percent)
+gate 3 Table 5 col 1 (All industries, All) Post-GPT x Trend (CPS levels, no CES scaling)	paper -3.884	ours -4.136	diagnostic	differs (over 4 percent)
+gate 3 Table 5 col 2 (All industries, No Covid) Trend (CPS levels, no CES scaling)	paper 4.871	ours 4.868	diagnostic	close (within 4 percent)
+gate 3 Table 5 col 2 (All industries, No Covid) Post-GPT x Trend (CPS levels, no CES scaling)	paper -3.872	ours -4.153	diagnostic	differs (over 4 percent)
+gate 3 Table 5 col 3 (All industries, No 2022/3) Trend (CPS levels, no CES scaling)	paper 4.814	ours 4.772	diagnostic	close (within 4 percent)
+gate 3 Table 5 col 3 (All industries, No 2022/3) Post-GPT x Trend (CPS levels, no CES scaling)	paper -3.339	ours -3.116	diagnostic	differs (over 4 percent)
+gate 3 Table 5 col 4 (Coding intensive, All) Trend (CPS levels, no CES scaling)	paper 6.11	ours 6.078	diagnostic	close (within 4 percent)
+gate 3 Table 5 col 4 (Coding intensive, All) Post-GPT x Trend (CPS levels, no CES scaling)	paper -6.248	ours -6.557	diagnostic	differs (over 4 percent)
+gate 3 Table 5 col 5 (Coding intensive, No Covid) Trend (CPS levels, no CES scaling)	paper 5.981	ours 5.976	diagnostic	close (within 4 percent)
+gate 3 Table 5 col 5 (Coding intensive, No Covid) Post-GPT x Trend (CPS levels, no CES scaling)	paper -6.118	ours -6.456	diagnostic	differs (over 4 percent)
+gate 3 Table 5 col 6 (Coding intensive, No 2022/3) Trend (CPS levels, no CES scaling)	paper 6.213	ours 6.193	diagnostic	close (within 4 percent)
+gate 3 Table 5 col 6 (Coding intensive, No 2022/3) Post-GPT x Trend (CPS levels, no CES scaling)	paper -4.063	ours -4.129	diagnostic	close (within 4 percent)
+gate 3 Table 5 col 7 (Non-coding intensive, All) Trend (CPS levels, no CES scaling)	paper 3.883	ours 3.852	diagnostic	close (within 4 percent)
+gate 3 Table 5 col 7 (Non-coding intensive, All) Post-GPT x Trend (CPS levels, no CES scaling)	paper -1.97	ours -2.175	diagnostic	differs (over 4 percent)
+gate 3 Table 5 col 8 (Non-coding intensive, No Covid) Trend (CPS levels, no CES scaling)	paper 3.977	ours 3.976	diagnostic	close (within 4 percent)
+gate 3 Table 5 col 8 (Non-coding intensive, No Covid) Post-GPT x Trend (CPS levels, no CES scaling)	paper -2.064	ours -2.299	diagnostic	differs (over 4 percent)
+gate 3 Table 5 col 9 (Non-coding intensive, No 2022/3) Trend (CPS levels, no CES scaling)	paper 3.68	ours 3.618	diagnostic	close (within 4 percent)
+gate 3 Table 5 col 9 (Non-coding intensive, No 2022/3) Post-GPT x Trend (CPS levels, no CES scaling)	paper -2.759	ours -2.302	diagnostic	differs (over 4 percent)
+Table 6 col 1 (All industries, All) Trend	paper -0.962	ours -0.831	diagnostic	differs (over 4 percent)
+Table 6 col 1 (All industries, All) Post-GPT x Trend	paper -3.222	ours -3.197	MAIN OUTPUT: within 4 percent, same sign	PASS
+Table 6 col 2 (All industries, No Covid) Trend	paper -1.184	ours -1.05	diagnostic	differs (over 4 percent)
+Table 6 col 2 (All industries, No Covid) Post-GPT x Trend	paper -3.0	ours -2.978	diagnostic	close (within 4 percent)
+Table 6 col 3 (All industries, No 2022/3) Trend	paper -0.849	ours -0.707	diagnostic	differs (over 4 percent)
+Table 6 col 3 (All industries, No 2022/3) Post-GPT x Trend	paper -4.427	ours -4.333	diagnostic	close (within 4 percent)
+Table 6 col 4 (Coding intensive, All) Trend	paper -2.359	ours -2.207	diagnostic	differs (over 4 percent)
+Table 6 col 4 (Coding intensive, All) Post-GPT x Trend	paper -3.561	ours -3.707	diagnostic	differs (over 4 percent)
+Table 6 col 5 (Coding intensive, No Covid) Trend	paper -2.797	ours -2.635	diagnostic	differs (over 4 percent)
+Table 6 col 5 (Coding intensive, No Covid) Post-GPT x Trend	paper -3.123	ours -3.279	diagnostic	differs (over 4 percent)
+Table 6 col 6 (Coding intensive, No 2022/3) Trend	paper -1.967	ours -1.779	diagnostic	differs (over 4 percent)
+Table 6 col 6 (Coding intensive, No 2022/3) Post-GPT x Trend	paper -5.943	ours -6.456	diagnostic	differs (over 4 percent)
+Table 6 col 7 (Non-coding intensive, All) Trend	paper 0.616	ours 0.729	diagnostic	differs (over 4 percent)
+Table 6 col 7 (Non-coding intensive, All) Post-GPT x Trend	paper -3.016	ours -2.857	diagnostic	differs (over 4 percent)
+Table 6 col 8 (Non-coding intensive, No Covid) Trend	paper 0.579	ours 0.687	diagnostic	differs (over 4 percent)
+Table 6 col 8 (Non-coding intensive, No Covid) Post-GPT x Trend	paper -2.978	ours -2.816	diagnostic	differs (over 4 percent)
+Table 6 col 9 (Non-coding intensive, No 2022/3) Trend	paper 0.533	ours 0.636	diagnostic	differs (over 4 percent)
+Table 6 col 9 (Non-coding intensive, No 2022/3) Post-GPT x Trend	paper -3.41	ours -2.867	diagnostic	differs (over 4 percent)
+Table 6 col 1 standard error of Post-GPT x Trend	paper 0.635	ours 0.627	diagnostic	close (within 4 percent)
+gate 4 Table A12 (threshold 0) col 1 Post-GPT x Trend	paper -3.683	ours -3.619	gate 4, within 4 percent	PASS
+gate 4 Table A12 (threshold 0) col 1 Trend	paper -1.325	ours -1.228	diagnostic	differs (over 4 percent)
+Table A13 (threshold 50) col 1 Post-GPT x Trend	paper -3.13	ours -3.075	diagnostic	close (within 4 percent)
+Table A13 (threshold 50) col 1 Trend	paper 0.02	ours 0.114	diagnostic	differs (over 4 percent)
+Table A10 (total growth, not leave-one-out) col 1 Post-GPT x Trend	paper -2.246	ours -2.226	diagnostic	close (within 4 percent)
+Table A10 (total growth, not leave-one-out) col 1 Trend	paper 1.792	ours 1.878	diagnostic	differs (over 4 percent)
+
+MAIN OUTPUT: Table 6 column 1 Post-GPT x Trend, paper -3.222, ours -3.197, band -3.351 to -3.093: MATCH (relative gap 0.78 percent) under the plan rule; rounded to the printed digits it is -3.20 against -3.22 (the rule that decides is to confirm)

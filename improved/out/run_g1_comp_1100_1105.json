@@ -1,0 +1,55 @@
+{
+ "switches": {
+  "weight": "comp",
+  "grouping": "1100=1105",
+  "threshold": 10,
+  "lump": "supersector",
+  "growth": "loo",
+  "start": "2015-01",
+  "end": "2026-01",
+  "threshold_months": "all",
+  "tag": "g1_comp_1100_1105"
+ },
+ "n_months_window": 133,
+ "n_industries": 180,
+ "n_lumped_components": 48,
+ "n_components": 221,
+ "unmapped_occ_2018_codes_weight_share": 0.0,
+ "unmapped_ind_nodes": {},
+ "unmapped_ind_weight_share": 0.0,
+ "gate1_shares_2022": {
+  "1010": 0.2882,
+  "1020": 1.3684,
+  "1100": 0.1366,
+  "1060": 0.0867,
+  "7900": 0.0491,
+  "5920": 0.0106,
+  "1760": 0.2788,
+  "1240": 0.2325,
+  "1700": 0.0166,
+  "1000": 1.2343
+ },
+ "gate1_total": 3.7018,
+ "gate2_csd": {
+  "coders_share_of_ind": 44.989,
+  "ind_share_of_emp": 2.684,
+  "ind_share_of_coders": 32.615,
+  "component_codes": [
+   7380
+  ]
+ },
+ "table5_col1": {
+  "trend": 4.851031556841185,
+  "post_trend": -4.136299942278534,
+  "se_post_trend": 0.3495534564302805,
+  "nobs": 133
+ },
+ "table6_col1": {
+  "trend": -0.8310934562545673,
+  "post_trend": -3.196743665183882,
+  "se_trend": 0.3435583067445224,
+  "se_post_trend": 0.6265385845060888,
+  "nobs": 133
+ },
+ "coders_2022m11_thousands": 6069.534172100001
+}

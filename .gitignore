@@ -1,0 +1,7 @@
+improved/inputs/*
+!improved/inputs/SOURCES.tsv
+improved/gate/
+*.parquet
+*.pdf
+*.zip
+__pycache__/

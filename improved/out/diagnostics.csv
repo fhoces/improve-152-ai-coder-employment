@@ -1,0 +1,15 @@
+tag,weight,grouping,threshold,lump,growth,start,end,threshold_months,gate1_total,t6_trend,t6_post_trend,t6_se_post,nobs,lumped_components
+baseline,comp,1100=1105,10,supersector,loo,2015-01,2026-01,all,3.7018,-0.831,-3.197,0.627,133,48
+end2024,comp,1100=1105,10,supersector,loo,2015-01,2024-12,all,3.7018,-0.831,-2.606,0.704,120,48
+final,final,1100=1105,10,supersector,loo,2015-01,2026-01,all,3.6885,-0.816,-3.263,0.617,133,48
+g1106,comp,1100=1105+1106,10,supersector,loo,2015-01,2026-01,all,3.7018,-0.831,-3.197,0.627,133,48
+g1_comp_1100_1105,comp,1100=1105,10,supersector,loo,2015-01,2026-01,all,3.7018,-0.831,-3.197,0.627,133,48
+g1_comp_1100_1105_1106,comp,1100=1105+1106,10,supersector,loo,2015-01,2026-01,all,3.7018,-0.831,-3.197,0.627,133,48
+g1_final_1100_1105,final,1100=1105,10,supersector,loo,2015-01,2026-01,all,3.6885,-0.816,-3.263,0.617,133,48
+g1_final_1100_1105_1106,final,1100=1105+1106,10,supersector,loo,2015-01,2026-01,all,3.6885,-0.816,-3.263,0.617,133,48
+sector,comp,1100=1105,10,sector,loo,2015-01,2026-01,all,3.7018,-0.871,-3.435,0.604,133,48
+thr0,comp,1100=1105,0,supersector,loo,2015-01,2026-01,all,3.7018,-1.228,-3.619,0.61,133,0
+thr50,comp,1100=1105,50,supersector,loo,2015-01,2026-01,all,3.7018,0.114,-3.075,0.573,133,120
+thrwin,comp,1100=1105,10,supersector,loo,2015-01,2026-01,window,3.7018,-0.831,-3.197,0.627,133,48
+total,comp,1100=1105,10,supersector,total,2015-01,2026-01,all,3.7018,1.878,-2.226,0.429,133,48
+win2014,comp,1100=1105,10,supersector,loo,2014-12,2025-12,all,3.7018,-0.934,-2.987,0.627,133,48
