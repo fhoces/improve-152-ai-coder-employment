@@ -5,8 +5,8 @@
 | Study | AI and Coder Employment: Compiling the Evidence |
 | Authors | Leland D. Crane and Paul E. Soto, 2026 |
 | Version used | Finance and Economics Discussion Series 2026-018 (March 2026) |
-| Census score before | 3 of 7: method described in detail, no code or data published |
-| Census score after | 6 of 7: our code, run on raw public data, matches within 4 percent; marks "our code", "raw public CPS files prepared by us", "coder list taken as printed from Table 1" |
+| Census score before | 2 of 6: method described in detail, no code or data published |
+| Census score after | 5 of 6: our code, run on raw public data, matches within 4 percent; marks "our code", "raw public CPS files prepared by us", "coder list taken as printed from Table 1" |
 | Date | 11 December 2026 |
 | Done by | Claude Opus 5.5 (search, plan, code and checks), under the census project's improvement protocol |
 | Cost | 8.59 dollars at list prices (search, plan, code and checks) |
@@ -15,8 +15,8 @@
 The paper finds that employment of coders slowed sharply after ChatGPT, against what their industries alone would
 predict. Its main output (Table 6, column 1) is the change in the trend after November 2022: -3.222 (standard error
 0.635). The authors published no code or data, but every input is public. This repository rebuilds the chain from the
-Census Bureau's monthly survey files: -3.197 (0.627), 0.8 percent from the printed value. The study moves from 3 to 6
-of 7.
+Census Bureau's monthly survey files: -3.197 (0.627), 0.8 percent from the printed value. The study moves from 2 to 5
+of 6.
 
 ## 2. What the authors published
 The paper only. See `original/README.md`.
